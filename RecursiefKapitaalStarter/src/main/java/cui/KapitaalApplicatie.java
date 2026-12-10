@@ -61,7 +61,7 @@ public class KapitaalApplicatie {
 	}
 	
 	private void wijzigStartkapitaal() {
-		double startkapitaal = geefWaarde(String.format("%nGeef het start kapitaal: "));
+		double startkapitaal = geefWaarde(String.format("%nGeef het startkapitaal: "));
 		dc.wijzigStartkapitaal(startkapitaal);
 	}
 
